@@ -1,0 +1,16 @@
+# Données (trop lourdes pour Git)
+data/
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
